@@ -10,9 +10,10 @@ Before proceeding, your computer must have the following:
 * The latest version of [Android Studio](https://github.com/ftctechnh/ftc_app/wiki/Installing-Android-Studio) or IntelliJ IDEA with the Android plugin
 * A USB-A port for wired uploads (the rectangular one, where orientation matters)
 
+You must also have a personal GitHub account in order to contribute to your team's code. [Sign up here.](https://github.com/join)
+
 ## Disable Instant Run
 
 It is imperative that you disable Instant Run in Android Studio before uploading. Follow [this guide](https://github.com/ftctechnh/ftc_app/wiki/Disabling-Android-Studio-Instant-Run) to disable it.
 
 ## Fork our repository
-
