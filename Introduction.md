@@ -17,3 +17,17 @@ You must also have a personal GitHub account in order to contribute to your team
 It is imperative that you disable Instant Run in Android Studio before uploading. Follow [this guide](https://github.com/ftctechnh/ftc_app/wiki/Disabling-Android-Studio-Instant-Run) to disable it.
 
 ## Fork our repository
+
+Press the "Fork" button on the top right of [our repository](GitHub.com/Andover-Robotics/ARC-Core) to fork it. The forked repository should belong to the team's organization. Note that each team should have **one** fork.
+
+## Import the project into Android Studio
+
+At the welcome page of Android Studio, select _Check out project from Version Control_, and select _GitHub_ at the dropdown (or alternatively, select _Git_ and click _Log in with GitHub_ at the left bottom corner).
+
+Then, after setting _Auth Type_ to _Password_, type your credentials and click _Login_.
+
+You will be prompted to select a repository to clone. Pick the repository you have just forked, and press _Clone_.
+
+Android Studio
+## Testing our Examples
+
