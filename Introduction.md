@@ -31,3 +31,6 @@ You will be prompted to select a repository to clone. Pick the repository you ha
 Android Studio
 ## Testing our Examples
 
+If you would like to view our examples for the `DriveTrain` class, navigate to the `com.andoverrobotics.core.examples` package. You can use the following file tree to help you find it:
+
+![Package located under TeamCode/java](https://i.imgur.com/Eq65P3k.png)
