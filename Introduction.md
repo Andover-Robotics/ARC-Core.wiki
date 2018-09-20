@@ -2,7 +2,7 @@
 
 ARC-Core is a shared codebase for Andover Robotics that includes helper classes, functions, and system abstractions. This page will guide your installation and initialization of ARC-Core for your team.
 
-_Problem with this page? [Create a new issue.](https://github.com/Andover-Robotics/ARC-Core/issues/new)._
+_Problem with this page? [Create a new issue](https://github.com/Andover-Robotics/ARC-Core/issues/new)._
 
 ## Prerequisites
 
