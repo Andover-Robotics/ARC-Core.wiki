@@ -22,15 +22,40 @@ Press the "Fork" button on the top right of [our repository](GitHub.com/Andover-
 
 ## Import the project into Android Studio
 
-At the welcome page of Android Studio, select _Check out project from Version Control_, and select _GitHub_ at the dropdown (or alternatively, select _Git_ and click _Log in with GitHub_ at the left bottom corner).
+When Android Studio first starts, it will prompt you to install the Android SDK and the emulators. Unless you plan to do additional Android development on your own, follow the configuration below in order to save storage space.
 
-Then, after setting _Auth Type_ to _Password_, type your credentials and click _Login_.
+![Untick _Android Virtual Device_ and _Performance_](https://i.imgur.com/Vv1woiw.png)
 
-You will be prompted to select a repository to clone. Pick the repository you have just forked, and press _Clone_.
+Android Studio will eventually install the libraries you have selected. This will take a while. Afterwards, you will be greeted with the startup screen. Select _Check out project from Version Control_, and select _GitHub_ at the dropdown (or alternatively, select _Git_ and click _Log in with GitHub_ at the left bottom corner):
 
-Android Studio
+![Android Studio startup menu](https://i.imgur.com/hET9mjd.png)
+
+Change Auth Type from _Token_ to _Password_, and enter your GitHub account credentials.
+
+![Logging in with GitHub](https://i.imgur.com/tGtL7S2.png)
+
+If the entered credentials are correct, the following dialog will be shown. Ensure that you are either the owner or a collaborator of your team's repository. Then, select the team repository using the URL dropdown (highlighted), choose a local location to store your team's code, and click _Clone_.
+
+![Repository selection dialog](https://i.imgur.com/Mxf2PX2.png)
+
+If Android Studio prompts you to import an existing Gradle project, do so. It will perform a Gradle build:
+
+![Performing the Gradle build](https://i.imgur.com/eC1IwFn.png)
+
+During the Gradle build, errors like the following may occur:
+
+![Missing target error](https://i.imgur.com/3SIEPtN.png)
+
+Whenever you encounter these errors, clicking on the tip below the error will usually solve the problem. You may also encounter the following dialog:
+
+![Gradle Update recommended](https://i.imgur.com/fmnewZn.png)
+
+Newer Gradle versions are okay, but make sure that Instant Run is turned off before uploading.
+
+Within 1 minute, the Gradle build should be complete.
+
 ## Testing our Examples
 
-If you would like to view our examples for the `DriveTrain` class, navigate to the `com.andoverrobotics.core.examples` package. You can use the following file tree to help you find it:
+On the left side of Android Studio you will find the Project tab. If your Gradle build succeeded, you may navigate to our Drivetrain usage examples:
 
-![Package located under TeamCode/java](https://i.imgur.com/Eq65P3k.png)
+![Package located under TeamCode/java](https://i.imgur.com/VOeVYsc.png)
