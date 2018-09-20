@@ -22,7 +22,11 @@ Press the "Fork" button on the top right of [our repository](GitHub.com/Andover-
 
 ## Import the project into Android Studio
 
-When Android Studio first starts, it will prompt you to install the Android SDK and the emulators. Unless you plan to do additional Android development on your own, follow the configuration below in order to save storage space.
+When Android Studio first starts, it will prompt you to install the Android SDK and the emulators. Select the _Standard_ setup type.
+
+![Selecting the Standard setup type](https://i.imgur.com/37vKnIu.png)
+
+Unless you plan to do additional Android development on your own, follow the configuration below in order to save storage space.
 
 ![Untick _Android Virtual Device_ and _Performance_](https://i.imgur.com/Vv1woiw.png)
 
@@ -59,3 +63,7 @@ Within 1 minute, the Gradle build should be complete.
 On the left side of Android Studio you will find the Project tab. If your Gradle build succeeded, you may navigate to our Drivetrain usage examples:
 
 ![Package located under TeamCode/java](https://i.imgur.com/VOeVYsc.png)
+
+To open a Java class, perform a double click on it. To upload it onto the Robot Controller **(NOT the Driver Station. Double check!)**, plug the phone into your computer and click the *Run* button at the top right corner:
+
+![Uploading code](https://i.imgur.com/8FLTYKG.png)
