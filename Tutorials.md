@@ -15,8 +15,10 @@ OpenCV _(Open Computer Vision Library)_ is something we are trying to work on ne
 ## [YouTube Playlist about Vuforia](https://www.youtube.com/watch?v=FaWOOYAOJf8) 
 Vuforia is the official image recognition software used by FTC for competitions. Ideally, we will phase out Vuforia in favor for OpenCV/DogeCV but knowledge on how Vuforia works will be needed as our fallback. Keep in mind videos 1-3 are somewhat outdated but whose insight is still useful.
 
+## [FTC's Control System Overview](https://github.com/ftctechnh/ftc_app/wiki/The-FTC-Control-System)
+This article provides an introduction to the FIRST Tech Challenge control system, which makes it possible for the drivers and your code to control the robot.
+
 ### All download links:
 [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (built into Android Studio)
 
 [Android Studio](https://developer.android.com/studio/index.html)
-
