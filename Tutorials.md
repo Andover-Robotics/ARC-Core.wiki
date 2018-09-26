@@ -6,7 +6,7 @@ We program FTC robots with Java using [Android Studio](https://developer.android
 ## [Beginner’s Guide on Java](https://www.tutorialspoint.com/java/index.htm)
 Java is the backbone of programming the robot, but an advanced knowledge of Java is not necessary to begin coding the robot.
 
-## [Useful Guide to Git](https://git-scm.com)
+## [Official Website of Git](https://git-scm.com)
 Git is a version control system that does a great job at organizing code collaboration. Download [GitHub Desktop](https://desktop.github.com/) and set it up with the repository that we will be using. 
 
 ## [Guide on how OpenCV works](https://www.youtube.com/watch?v=bSeFrPrqZ2A)
@@ -16,9 +16,7 @@ OpenCV _(Open Computer Vision Library)_ is something we are trying to work on ne
 Vuforia is the official image recognition software used by FTC for competitions. Ideally, we will phase out Vuforia in favor for OpenCV/DogeCV but knowledge on how Vuforia works will be needed as our fallback. Keep in mind videos 1-3 are somewhat outdated but whose insight is still useful.
 
 ### All download links:
-[Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+[Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (built into Android Studio)
 
 [Android Studio](https://developer.android.com/studio/index.html)
-
-[GitHub Desktop](https://desktop.github.com/)
 
