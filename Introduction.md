@@ -8,6 +8,7 @@ _Problem with this page? [Create a new issue](https://github.com/Andover-Robotic
 
 Before proceeding, your computer must have the following:
 * The latest version of [Android Studio](https://github.com/ftctechnh/ftc_app/wiki/Installing-Android-Studio)
+* The Git versioning system ([Download here](https://git-scm.com/download))
 * A USB-A port for wired uploads (the rectangular one, where orientation matters)
 
 You must also have a personal GitHub account in order to contribute to your team's code. [Sign up here.](https://github.com/join)
